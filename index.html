@@ -3,138 +3,253 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Love Agency | وكالة روح الحب</title>
+<title>LUXE لوف</title>
 <style>
 *{box-sizing:border-box;font-family:Tahoma,Arial}
-body{margin:0;background:linear-gradient(160deg,#f3e8ff,#fff,#fdf2f8);color:#2b123f}
-:root{--c:#8b3dff;--c2:#d946ef;--gold:#d4a017}
-button{cursor:pointer;border:0}
-input,select{width:100%;padding:14px;margin:7px 0;border:1px solid #e9d5ff;border-radius:14px;background:#fff;font-size:16px}
-.btn{width:100%;padding:15px;border-radius:16px;background:linear-gradient(90deg,var(--c),var(--c2));color:#fff;font-weight:bold;font-size:17px;margin:8px 0}
-.out{width:100%;padding:14px;border-radius:16px;background:#fff;border:1px solid #e9d5ff;margin:6px 0;font-weight:bold}
-.wrap{max-width:480px;margin:auto;padding:18px 16px 90px}
-.logo{text-align:center;margin:25px 0}
-.heart{font-size:72px;filter:drop-shadow(0 8px 18px #c084fc)}
-.logo h1{margin:0;color:var(--c);font-size:38px}
-.logo p{color:var(--gold);font-weight:bold}
-.card{background:rgba(255,255,255,.9);border:1px solid #f0e6ff;border-radius:22px;padding:18px;box-shadow:0 10px 30px #e9d5ff;margin:14px 0}
-.hidden{display:none}
-a{color:var(--c);font-weight:bold;cursor:pointer}
-.upload{border:2px dashed var(--c);border-radius:16px;padding:18px;text-align:center;background:#faf5ff}
-.upload img{max-width:100%;border-radius:12px;margin-top:10px}
-.ok{background:#f5f3ff;border:1px solid var(--gold);border-radius:14px;padding:12px;display:none}
-.top{display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:#fff;padding:12px;z-index:5;border-bottom:1px solid #f3e8ff}
-.top b{color:var(--c);font-size:22px}
-.stories{display:flex;gap:14px;overflow:auto;padding:14px 2px}
-.story{text-align:center;min-width:68px;font-size:12px}
-.av{width:62px;height:62px;border-radius:50%;background:linear-gradient(135deg,var(--c),var(--gold));display:grid;place-items:center;color:#fff;font-size:28px;margin:auto;border:3px solid #fff;box-shadow:0 0 0 3px var(--c)}
-.live{color:#fff;background:red;border-radius:8px;padding:1px 6px;font-size:10px}
-.post img{width:100%;border-radius:18px}
-.actions{font-size:25px;display:flex;gap:16px}
-.nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid #eee;display:flex;justify-content:space-around;padding:10px;z-index:9}
-.nav button{background:none;font-size:24px}
-.nav small{display:block;font-size:11px}
-.row{display:flex;justify-content:space-between;align-items:center;padding:14px 4px;border-bottom:1px solid #f5f0ff;cursor:pointer}
-.colors{display:flex;gap:12px;flex-wrap:wrap}
-.dot{width:46px;height:46px;border-radius:50%;border:3px solid #fff;box-shadow:0 2px 10px #ccc}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
-.grid div{height:110px;border-radius:10px;background:linear-gradient(135deg,var(--c),#f9a8d4);display:grid;place-items:center;font-size:34px}
-.reel{height:72vh;border-radius:24px;background:linear-gradient(160deg,var(--c),#111);color:#fff;display:grid;place-items:center;font-size:70px;position:relative}
-.room{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;text-align:center}
-.switch{width:52px;height:28px}
-.badge{background:linear-gradient(90deg,var(--gold),#facc15);padding:3px 10px;border-radius:20px;font-size:12px;font-weight:bold}
-body.dark{background:#12081f;color:#fff}
-body.dark .card,body.dark .top,body.dark .nav{background:#1e1033;color:#fff}
+body{margin:0;background:#0a0a0a;color:#fff;padding-bottom:80px}
+header{position:sticky;top:0;background:#0a0a0a;padding:14px;display:flex;justify-content:space-between;border-bottom:1px solid #d4af37;z-index:5}
+.logo{font-size:27px;font-weight:bold;color:#d4af37;letter-spacing:3px}
+.page{display:none;padding:12px}.page.active{display:block}
+input,textarea,select{width:100%;padding:13px;margin:7px 0;border-radius:12px;border:1px solid #444;background:#1a1a1a;color:#fff}
+button{background:linear-gradient(45deg,#b8860b,#ffd700);border:0;padding:13px;border-radius:12px;font-weight:bold;width:100%;margin:6px 0}
+.white{background:#fff}.blue{background:#1877f2;color:#fff}.green{background:#25d366;color:#fff}
+.box{max-width:440px;margin:30px auto;padding:20px;text-align:center}
+.stories{display:flex;gap:14px;overflow:auto;padding:8px 0}
+.story{text-align:center;font-size:12px}.story img{width:68px;height:68px;border-radius:50%;border:3px solid #d4af37;object-fit:cover}
+.post{background:#151515;border:1px solid #333;border-radius:18px;margin:14px 0;overflow:hidden}
+.post img.main{width:100%;height:370px;object-fit:cover}.pad{padding:12px}
+.actions{font-size:25px;display:flex;gap:18px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}.grid img{width:100%;height:125px;object-fit:cover}
+.reel{height:78vh;border-radius:20px;background-size:cover;background-position:center;position:relative;margin:12px 0}
+.reel div{position:absolute;bottom:18px;right:15px;text-shadow:0 2px 8px #000}
+.chat,.set{display:flex;gap:12px;align-items:center;padding:14px;border-bottom:1px solid #222;cursor:pointer}
+.chat img,.avatar{width:58px;height:58px;border-radius:50%;object-fit:cover;border:2px solid #d4af37}
+nav{position:fixed;bottom:0;left:0;right:0;background:#111;border-top:1px solid #d4af37;display:flex;justify-content:space-around;padding:9px 0;z-index:9}
+nav span{text-align:center;font-size:11px;cursor:pointer}
+.bubble{background:#222;padding:11px;border-radius:16px;margin:8px;max-width:80%}
+.me{background:#8a6d00;margin-right:auto}
+.row{display:flex;gap:7px}.row input{flex:1}.row button{width:70px}
+.card{background:#161616;border:1px solid #d4af37;border-radius:16px;padding:14px;margin:10px 0}
+.card img{width:100%;border-radius:12px}
+.line{height:8px;background:#333;border-radius:20px;overflow:hidden;margin:18px 0}
+.line div{height:100%;width:65%;background:linear-gradient(90deg,#b8860b,#ffd700)}
+small{color:#bbb}
 </style>
 </head>
 <body>
 
-<section id="login" class="wrap">
-<div class="logo"><div class="heart">💜</div><h1>Love Agency</h1><p>👑 وكالة روح الحب 👑</p></div>
-<div class="card">
-<h2>تسجيل الدخول</h2>
-<input id="li" placeholder="الجيميل أو رقم التليفون">
-<input id="lp" type="password" placeholder="كلمة السر">
-<button class="btn" onclick="doLogin()">تسجيل الدخول</button>
-<button class="out" onclick="social('جوجل')">🔵 الدخول بجوجل</button>
-<button class="out" onclick="social('فيسبوك')">🔷 الدخول بفيسبوك</button>
-<button class="out" onclick="alert('هيوصلك كود على رقم التليفون')">📱 الدخول برقم التليفون</button>
-<p>ليس لديك حساب؟ <a onclick="show('signup')">إنشاء حساب جديد</a></p>
-</div></section>
-
-<section id="signup" class="wrap hidden">
-<div class="logo"><div class="heart">💜</div><h1>Love Agency</h1><p>إنشاء حساب جديد</p></div>
-<div class="card">
-<input id="su" placeholder="الجيميل أو رقم التليفون">
-<input id="sp" type="password" placeholder="كلمة السر">
-<label><b>من فضلك، الـ ID بتاعك في برنامج ياهو في وكالة روح الحب</b></label>
-<input id="sid" placeholder="مثال: 12345678" oninput="findName()">
-<div id="found" class="ok"></div>
-<label><b>ارفع سكرينة حسابك في برنامج ياهو</b></label>
-<div class="upload">📸 دوس هنا واختار السكرينة
-<input type="file" accept="image/*" onchange="preview(event)">
-<img id="shot">
+<div id="login" class="box">
+<div class="logo">LUXE 👑</div><p>لوف | وكالة الفخامة</p>
+<input id="name" placeholder="الاسم بالكامل *">
+<input id="uid" placeholder="الآي دي ID بتاعك *">
+<input id="contact" placeholder="الجيميل أو رقم التليفون أو حساب فيسبوك *">
+<select id="method">
+<option>إنشاء حساب بالجيميل</option>
+<option>إنشاء حساب بفيسبوك</option>
+<option>إنشاء حساب برقم التليفون</option>
+</select>
+<p>📸 ارفع سكرينة حسابك من برنامج ياهو *</p>
+<input type="file" accept="image/*" onchange="shot(event)">
+<img id="shotPrev" style="width:100%;border-radius:14px">
+<button onclick="register()">إنشاء حساب وإرسال للمراجعة</button>
+<button class="white" onclick="pick(0)">G بالجيميل</button>
+<button class="blue" onclick="pick(1)">f بفيسبوك</button>
+<button class="green" onclick="pick(2)">📱 برقم التليفون</button>
+<hr><button onclick="adminLogin()">👑 دخول رئيس الوكالة</button>
 </div>
-<button class="btn" onclick="doSignup()">إنشاء الحساب</button>
-<p>لديك حساب؟ <a onclick="show('login')">تسجيل الدخول</a></p>
-</div></section>
 
-<section id="pending" class="wrap hidden">
-<div class="logo"><div class="heart">⏳</div><h1>طلبك تحت المراجعة</h1><p>تحت المراجعة من رئيس الوكالة</p></div>
-<div class="card">
-<p>✅ تم استلام بياناتك</p><p>🟣 تحت المراجعة من رئيس الوكالة</p><p>⚪ الموافقة والدخول للتطبيق</p>
+<div id="pending" class="box" style="display:none">
+<div style="font-size:65px">⏳</div>
+<h2>تحت مراجعة رئيس الوكالة</h2>
+<div class="line"><div></div></div>
 <p id="pendingInfo"></p>
-<button class="btn" onclick="approve()">موافقة رئيس الوكالة (تجربة)</button>
-<button class="out" onclick="show('login')">تسجيل الخروج</button>
-</div></section>
+<p>حسابك متعلّق ومش هتقدر تدخل غير لما رئيس الوكالة يوافق على قبولك.</p>
+<button onclick="checkApproved()">تحديث الحالة</button>
+</div>
 
-<section id="app" class="hidden">
-<div class="top"><b>Love Agency 💜</b><span>🪙 1,250 &nbsp; 🔔 &nbsp; ✉️</span></div>
-<div class="wrap" id="page"></div>
-<nav class="nav">
-<button onclick="page('home')">🏠<small>الرئيسية</small></button>
-<button onclick="page('reels')">🎬<small>ريلز</small></button>
-<button onclick="page('voice')">🎤<small>غرف صوتية</small></button>
-<button onclick="page('msgs')">💬<small>الرسائل</small></button>
-<button onclick="page('profile')">👤<small>حسابي</small></button>
-</nav></section>
+<div id="admin" style="display:none;padding:14px">
+<h2>👑 لوحة رئيس الوكالة</h2>
+<p>طلبات الانضمام والسكرينات:</p>
+<div id="requests"></div>
+<button onclick="location.reload()">خروج</button>
+</div>
+
+<div id="app" style="display:none">
+<header><div class="logo">LUXE</div><div style="font-size:22px">📞 🎥 ♡ ✉ ⚙️</div></header>
+
+<section id="home" class="page active">
+<div class="stories" id="stories"></div><div id="feed"></div>
+</section>
+
+<section id="explore" class="page">
+<input placeholder="🔍 ابحث عن أشخاص، جروبات، قنوات، هاشتاج">
+<div class="grid" id="grid"></div>
+</section>
+
+<section id="reels" class="page"><div id="reelBox"></div></section>
+
+<section id="chatsPage" class="page">
+<h2>واتساب LUXE 💬</h2>
+<input placeholder="🔍 بحث أو بدء محادثة جديدة">
+<div class="card">🟢 <b>الحالات</b><br><small>اضغط لإضافة حالة</small></div>
+<div class="card">📢 <b>قناة LUXE الرسمية</b><br><small>أخبار الوكالة</small></div>
+<div class="card">👥 <b>جروب أعضاء الوكالة</b><br><small>محادثة جماعية</small></div>
+<div class="card">📞 <b>المكالمات</b><br><small>مكالمات صوت وفيديو</small></div>
+<div id="chats"></div>
+</section>
+
+<section id="chatRoom" class="page">
+<button onclick="show('chatsPage')">⬅ رجوع</button>
+<h3 id="chatName"></h3><small>متصل الآن</small>
+<div id="messages">
+<div class="bubble">أهلاً بيك في LUXE ✨</div>
+<div class="bubble me">أهلاً بيك 👋</div>
+</div>
+<div class="row"><input id="msg" placeholder="اكتب رسالة...">
+<button onclick="sendMsg()">➤</button></div>
+<div class="row">
+<button onclick="alert('🎤 سجل رسالة صوتية')">🎤 صوت</button>
+<button onclick="alert('📎 إرسال صورة أو ملف')">📎 ملف</button>
+<button onclick="alert('📞 مكالمة صوتية')">📞</button>
+<button onclick="alert('🎥 مكالمة فيديو')">🎥</button>
+</div>
+</section>
+
+<section id="create" class="page">
+<h2>بوست / ريلز / حالة ✨</h2>
+<input type="file" accept="image/*,video/*" onchange="preview(event)">
+<img id="prev" style="width:100%;border-radius:16px">
+<textarea id="caption" placeholder="اكتب وصف... #هاشتاج @منشن"></textarea>
+<input placeholder="📍 إضافة مكان">
+<button onclick="publish()">نشر</button>
+</section>
+
+<section id="profile" class="page" style="text-align:center">
+<img class="avatar" style="width:100px;height:100px" src="https://i.pravatar.cc/200?img=12">
+<h2 id="myName"></h2><p id="myId"></p>
+<p>✨ عضو معتمد في وكالة LUXE</p>
+<div style="display:flex;justify-content:space-around">
+<b>12<br>بوست</b><b>1.2K<br>متابِع</b><b>340<br>بيتابع</b></div>
+<button>تعديل البروفايل</button>
+<button onclick="show('settings')">⚙️ الإعدادات</button>
+<div class="grid" id="myGrid"></div>
+</section>
+
+<section id="settings" class="page">
+<button onclick="show('profile')">⬅ رجوع</button>
+<h2>⚙️ الإعدادات</h2>
+<h3>إعدادات واتساب</h3><div id="waSettings"></div>
+<h3>إعدادات إنستجرام</h3><div id="igSettings"></div>
+<button onclick="localStorage.clear();location.reload()">تسجيل الخروج</button>
+</section>
+
+<nav>
+<span onclick="show('home')">⌂<br>الرئيسية</span>
+<span onclick="show('explore')">🔍<br>استكشاف</span>
+<span onclick="show('reels')">▶<br>ريلز</span>
+<span onclick="show('create')">➕<br>نشر</span>
+<span onclick="show('chatsPage')">💬<br>محادثات</span>
+<span onclick="show('profile')">👤<br>بروفايلي</span>
+</nav>
+</div>
 
 <script>
-const members={"12345678":"أحمد محمد","87654321":"سارة علي","11112222":"محمود حسن"};
-let user={name:"أحمد محمد",id:"12345678"};
-function show(id){["login","signup","pending","app"].forEach(x=>document.getElementById(x).classList.add("hidden"));document.getElementById(id).classList.remove("hidden");window.scrollTo(0,0)}
-function social(n){alert("الدخول بـ"+n+" هيتربط في المرحلة الجاية، كمّل إنشاء الحساب أول مرة");show("signup")}
-function findName(){let id=sid.value.trim(),f=document.getElementById("found");if(members[id]){f.style.display="block";f.innerHTML="✅ <b>"+members[id]+"</b><br>تم التعرف عليك، وده هيبقى الـ ID بتاعك في Love Agency كمان";user={name:members[id],id}}else{f.style.display=id?"block":"none";f.innerHTML="الـ ID ده هيبقى بتاعك هنا، واسمك هيتأكد من السكرينة في المراجعة";user={name:"عضو وكالة روح الحب",id}}}
-function preview(e){shot.src=URL.createObjectURL(e.target.files[0])}
-function doSignup(){if(!su.value||!sp.value||!sid.value||!shot.src)return alert("كمّل الجيميل أو التليفون وكلمة السر والـ ID والسكرينة");localStorage.setItem("la_user",JSON.stringify(user));pendingInfo.innerHTML="👤 "+user.name+"<br>🆔 ID: "+user.id+"<br>📸 تم استلام السكرينة";show("pending")}
-function doLogin(){if(!li.value||!lp.value)return alert("اكتب الجيميل أو رقم التليفون وكلمة السر");let u=localStorage.getItem("la_user");if(u)user=JSON.parse(u);enter()}
-function approve(){enter()}
-function enter(){show("app");page("home")}
-function page(p){
-let h="";
-if(p=="home")h=`<div class="stories">${["لايف","سارة","أحمد","نور","ليلى","عمر"].map((n,i)=>`<div class="story"><div class="av">👤</div>${i==0?'<span class="live">LIVE</span>':n}</div>`).join("")}</div>
-<div class="card"><b>🎤 غرف صوتية مباشرة</b><div class="row"><span>💜 غرفة روح الحب</span><button class="badge" onclick="page('voice')">دخول</button></div><div class="row"><span>🎵 سهرة غنائية</span><button class="badge" onclick="page('voice')">دخول</button></div></div>
-<div class="card post"><b>👑 ${user.name}</b> <span class="badge">VIP</span><p>أهلاً بيكم في وكالة روح الحب 💜</p><img src="https://picsum.photos/700/500"><div class="actions"><span onclick="this.textContent='❤️'">🤍</span><span>💬</span><span>↗️</span><span onclick="alert('تم إرسال هدية 🎁')">🎁</span></div></div>`;
-if(p=="reels")h=`<div class="reel">🎤<div style="position:absolute;bottom:18px;right:18px;font-size:18px">@${user.name}<br>🎵 أغنية رائجة</div><div style="position:absolute;left:15px;bottom:80px;font-size:28px">❤️<br>💬<br>🎁<br>↗️</div></div>`;
-if(p=="voice")h=`<div class="card"><h2>🎤 غرفة روح الحب <span class="live">LIVE</span></h2><div class="room">${Array(8).fill(0).map((_,i)=>`<div><div class="av">${i==0?"👑":"👤"}</div>${i==0?user.name:"مايك "+(i+1)}<br>🎙️</div>`).join("")}</div><input placeholder="اكتب رسالة في الغرفة..."><button class="btn" onclick="alert('تم إرسال هدية 🎁')">🎁 إرسال هدية</button></div>`;
-if(p=="msgs")h=`<h2>الرسائل</h2>`+["سارة علي","أحمد محمد","جروب الوكالة 👑","نور الهدى"].map(n=>`<div class="card row"><span><b>${n}</b><br><small>آخر رسالة...</small></span><span>📞 🎥</span></div>`).join("");
-if(p=="profile")h=`<div class="card" style="text-align:center"><div class="av" style="width:95px;height:95px;font-size:45px">👑</div><h2>${user.name} <span class="badge">VIP</span></h2><p>🆔 ID: ${user.id}</p><p><b>12.5K</b> متابِع &nbsp; <b>320</b> منشور &nbsp; <b>9,800</b> هدية</p><button class="btn">تعديل الملف الشخصي</button><button class="out" onclick="page('settings')">⚙️ الإعدادات</button></div><div class="grid">${"💜🎤👑🎵🌙✨🎁🔥💎".split("").map(e=>`<div>${e}</div>`).join("")}</div>`;
-if(p=="settings")h=`<h2>⚙️ الإعدادات</h2><div class="card">
-<div class="row"><span>👤 الحساب وتعديل الملف</span><span>›</span></div>
-<div class="row"><span>🔒 الخصوصية</span><span>›</span></div>
-<div class="row"><span>🛡️ الأمان والبصمة</span><span>›</span></div>
-<div class="row"><span>🔔 الإشعارات</span><input class="switch" type="checkbox" checked></div>
-<div class="row"><span>🌙 الوضع الليلي</span><input class="switch" type="checkbox" onchange="document.body.classList.toggle('dark')"></div>
-<div class="row"><span>🔗 الحسابات المرتبطة: جيميل / فيسبوك / التليفون</span><span>›</span></div>
-<div class="row"><span>🪙 المحفظة والهدايا</span><span>›</span></div>
-<div class="row"><span>🌐 اللغة: العربية</span><span>›</span></div>
-<div class="row"><span>🚫 المحظورون</span><span>›</span></div>
-<h3>🎨 المظهر والألوان</h3><div class="colors">
-${[["#8b3dff","#d946ef"],["#ec4899","#f472b6"],["#2563eb","#06b6d4"],["#059669","#84cc16"],["#d4a017","#facc15"],["#111","#555"],["#dc2626","#f97316"]].map(c=>`<button class="dot" style="background:linear-gradient(135deg,${c[0]},${c[1]})" onclick="setColor('${c[0]}','${c[1]}')"></button>`).join("")}
-</div><button class="out" onclick="show('login')">تسجيل الخروج</button></div>`;
-document.getElementById("page").innerHTML=h;window.scrollTo(0,0)}
-function setColor(a,b){document.documentElement.style.setProperty("--c",a);document.documentElement.style.setProperty("--c2",b);localStorage.setItem("la_color",a+"|"+b)}
-let c=localStorage.getItem("la_color");if(c){c=c.split("|");setColor(c[0],c[1])}
+const pics=[1015,1016,1018,1025,1035,1043,1044,1050,1060];
+const names=["سارة","أحمد","نور","ليلى","عمر","مريم","يوسف","هنا"];
+let users=JSON.parse(localStorage.getItem('luxeUsers')||'[]');
+let shotData="";
+
+function pick(i){document.getElementById('method').selectedIndex=i;
+alert('كمّل اسمك والآي دي وارفع سكرينة ياهو');}
+function shot(e){let r=new FileReader();
+r.onload=()=>{shotData=r.result;document.getElementById('shotPrev').src=shotData};
+r.readAsDataURL(e.target.files[0]);}
+
+function register(){
+let name=nameEl.value.trim(),uid=uidEl.value.trim(),
+contact=contactEl.value.trim(),method=methodEl.value;
+if(!name||!uid||!contact){alert('اكتب الاسم والآي دي وبيانات الحساب');return;}
+if(!shotData){alert('لازم ترفع سكرينة حسابك من برنامج ياهو');return;}
+if(!users.find(u=>u.uid==uid)){
+users.push({name,uid,contact,method,shot:shotData,status:'pending'});
+localStorage.setItem('luxeUsers',JSON.stringify(users));}
+localStorage.setItem('luxeCurrent',uid);checkApproved();
+}
+const nameEl=document.getElementById('name'),uidEl=document.getElementById('uid'),
+contactEl=document.getElementById('contact'),methodEl=document.getElementById('method');
+
+function checkApproved(){
+let uid=localStorage.getItem('luxeCurrent');if(!uid)return;
+users=JSON.parse(localStorage.getItem('luxeUsers')||'[]');
+let u=users.find(x=>x.uid==uid);if(!u)return;
+login.style.display='none';
+if(u.status=='approved'){pending.style.display='none';app.style.display='block';
+myName.innerText=u.name;myId.innerText='ID: '+u.uid;}
+else{pending.style.display='block';
+pendingInfo.innerText=u.name+' | ID: '+u.uid+' | '+u.method;}
+}
+function adminLogin(){
+if(prompt('كود رئيس الوكالة')!='1234'){alert('الكود غلط');return;}
+login.style.display='none';admin.style.display='block';renderRequests();
+}
+function renderRequests(){
+users=JSON.parse(localStorage.getItem('luxeUsers')||'[]');
+requests.innerHTML=users.length?users.map((u,i)=>
+`<div class="card"><b>${u.name}</b><br>ID: ${u.uid}<br>${u.contact}<br>${u.method}
+<br>سكرينة ياهو:<img src="${u.shot}">
+الحالة: ${u.status=='approved'?'✅ مقبول':'⏳ تحت مراجعة رئيس الوكالة'}
+<button onclick="approve(${i})">✅ موافقة وقبول</button>
+<button onclick="reject(${i})">❌ رفض</button></div>`).join('')
+:'مفيش طلبات لسه';
+}
+function approve(i){users[i].status='approved';
+localStorage.setItem('luxeUsers',JSON.stringify(users));renderRequests();}
+function reject(i){users.splice(i,1);
+localStorage.setItem('luxeUsers',JSON.stringify(users));renderRequests();}
+
+function show(id){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+document.getElementById(id).classList.add('active');window.scrollTo(0,0);}
+function postHTML(n,p,c){return `<div class="post"><div class="pad"><b>${n}</b> 👑</div>
+<img class="main" src="https://picsum.photos/id/${p}/700/700"><div class="pad">
+<div class="actions"><span onclick="this.innerText='❤️'">♡</span><span>💬</span><span>↗</span><span>🔖</span></div>
+<p><b>${n}</b> ${c}</p><small>عرض التعليقات</small></div></div>`;}
+
+stories.innerHTML=names.map((n,i)=>
+`<div class="story"><img src="https://i.pravatar.cc/150?img=${i+5}"><br>${n}</div>`).join('');
+feed.innerHTML=names.map((n,i)=>postHTML(n,pics[i],"لحظة فخمة ✨")).join('');
+let g=pics.map(p=>`<img src="https://picsum.photos/id/${p}/400/400">`).join('');
+grid.innerHTML=g;myGrid.innerHTML=g;
+reelBox.innerHTML=pics.slice(0,4).map((p,i)=>
+`<div class="reel" style="background-image:url(https://picsum.photos/id/${p}/600/1000)">
+<div><b>@${names[i]}</b><p>ريلز 🔥 ❤️ 💬 ↗ 🎵</p></div></div>`).join('');
+chats.innerHTML=names.map((n,i)=>
+`<div class="chat" onclick="openChat('${n}')">
+<img src="https://i.pravatar.cc/150?img=${i+5}">
+<div><b>${n}</b><br><small>آخر رسالة... ✓✓</small></div></div>`).join('');
+
+const wa=["👤 الحساب","🔒 الخصوصية","🔔 الإشعارات","💬 الدردشات","🎨 المظهر والخلفية",
+"📦 التخزين والبيانات","🌐 لغة التطبيق","🚫 المحظورون","⭐ الرسائل المميزة",
+"📱 الأجهزة المرتبطة","🔐 التحقق بخطوتين","❓ المساعدة","ℹ️ حول التطبيق"];
+const ig=["👤 تعديل البروفايل","🔒 حساب خاص","👥 الأصدقاء المقربون","🚫 الحسابات المحظورة",
+"🔕 كتم الإشعارات","❤️ إخفاء عدد الإعجاب","💬 الرسائل والردود على القصص",
+"🏷️ المنشن والوسوم","📥 المحفوظة والأرشيف","⬇️ تنزيل بياناتك",
+"🔐 كلمة السر والأمان","🌙 الوضع الليلي","❓ مركز المساعدة"];
+waSettings.innerHTML=wa.map(s=>`<div class="set" onclick="alert('${s}')">${s}</div>`).join('');
+igSettings.innerHTML=ig.map(s=>`<div class="set" onclick="alert('${s}')">${s}</div>`).join('');
+
+function openChat(n){chatName.innerText=n;show('chatRoom');}
+function sendMsg(){if(!msg.value)return;
+messages.innerHTML+=`<div class="bubble me">${msg.value} ✓✓</div>`;msg.value='';}
+let imgData="";
+function preview(e){let r=new FileReader();
+r.onload=()=>{imgData=r.result;prev.src=imgData};r.readAsDataURL(e.target.files[0]);}
+function publish(){
+feed.insertAdjacentHTML('afterbegin',
+imgData?`<div class="post"><img class="main" src="${imgData}">
+<div class="pad"><p>${caption.value}</p></div></div>`
+:postHTML("أنا",1015,caption.value||"بوست جديد ✨"));
+show('home');alert("تم النشر 🎉");}
+checkApproved();
 </script>
 </body>
 </html>
